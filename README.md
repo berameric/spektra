@@ -62,6 +62,24 @@ If the instrument does not connect, see [Troubleshooting](docs/TROUBLESHOOTING.m
 | Plot | Zoom and pan by mouse, wheel or touch; range selection; reference spectrum for comparison; overview of the full range when zoomed |
 | Export | Spectrum and peak table as CSV with acquisition metadata; plot as PNG; peak table to the clipboard |
 
+### Keyboard and mouse
+
+Connect the instrument first to acquire spectra. For the single-key controls, move focus out of text fields. Space activates a focused button instead of toggling live acquisition.
+
+| Where | Key or gesture | Action |
+| --- | --- | --- |
+| Main view | `A` / Space | Acquire one spectrum / start or stop live acquisition |
+| Main view | `H` | Hold the current spectrum as a reference or release it |
+| Main view | `L` | Switch between linear and logarithmic intensity |
+| Main view | `P` | Hide or show the peaks panel |
+| Main view | Esc / `R` | Clear the selection / reset the view |
+| Exposure field | ↑ / ↓ | Step to a longer or shorter exposure |
+| Exposure field | Enter / Esc | Apply the edit / discard it |
+| Plot | Click a peak | Select the whole peak |
+| Plot | Drag / drag a selection edge | Select a range / adjust one limit |
+| Plot | Shift + drag | Pan the zoomed view |
+| Plot | Scroll wheel / double-click | Zoom / reset the view |
+
 ## Supported instruments
 
 Spektra recognises an Ocean Insight instrument by its USB IDs and selects the driver from a table of per-model
